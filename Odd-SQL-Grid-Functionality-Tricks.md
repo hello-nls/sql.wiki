@@ -9,5 +9,6 @@ The NLS SQL Grid is useful for anyone who doesn't know how to write an SQL state
 
 ## Criteria
 
-* = Today will not work, but >= or <= Today, and < Today+1 works
-  * To get Today, use 2 fields with criteria: < Today+1 and > Today-1
+
+* = Today will not work, but TODAY does, as well as >= or <= Today, and < Today+1 works
+* status_code_no: 0,1, and 2 are reserved for Active, Closed, Restructured. Beyond that are the status codes you have added to your system.
