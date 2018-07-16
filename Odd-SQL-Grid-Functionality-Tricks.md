@@ -10,4 +10,4 @@ The NLS SQL Grid is useful for anyone who doesn't know how to write an SQL state
 ## Criteria
 
 * = Today will not work, but >= or <= Today, and < Today+1 works
-* * To get Today, use 2 fields with criteria: < Today+1 and > Today-1
+  * To get Today, use 2 fields with criteria: < Today+1 and > Today-1
