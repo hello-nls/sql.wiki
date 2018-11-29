@@ -4,6 +4,11 @@ Welcome to the sql wiki!
 
 ## Samples
 
+* [NLSsql scripts by rpaul](https://github.com/rpaulPCG/NLSsql)
+*
+
+.
+
 ## Tutorials
 
 ## NLS SQL Grid
